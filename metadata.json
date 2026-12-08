@@ -1,0 +1,6 @@
+{
+  "name": "CoinPoll",
+  "description": "Your Opinion. Your Coins. Your Poll. Social polling platform with virtual coin staking, proportional rewards, coin gifting, and live leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
